@@ -148,3 +148,8 @@ BRYANANDA FANDI AKBAR   (201410370311020)
 
 DEDI PURNIAWAN		(201410370311031)
 
+untuk Diagram yang telah diubah ada disini : karena tidak bisa di upload disini dan karena menggunakan tabel. maka di upload di dropbox : 
+[link 1](https://www.dropbox.com/ow/msft/edit/home/diagram%20untuk%20tugas%20besarr.docx?force_role=personal&hpt_click_ts=1431776452021)
+
+{alternative}
+[link 2](https://www.dropbox.com/home?preview=diagram+untuk+tugas+besarr.docx)
