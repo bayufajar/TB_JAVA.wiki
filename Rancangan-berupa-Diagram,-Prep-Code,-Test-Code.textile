@@ -1,0 +1,454 @@
+Kondisiruangkelas
+Kondisiruangkelas()
+Int panjang
+Int lebar
+Int luas
+Int jumlah kursi
+Int jumlah pintu
+Int jumlahjendela
+Int rasioluas
+
+
+ruangkelastest	
+Main()	
+			
+
+
+Lingkunganruangkelas
+Lingkunganruangkelas()	
+String kondisiruang
+String kondpintu
+String kondjendela
+String konddinding
+String kondatap
+String kondlantai	
+
+
+
+Identitasruangkelas
+Identitasruangkelas()
+String namaruang
+String lokasiruang
+String faJur	
+
+
+
+Indukinterfaces
+Kondisi()
+Posisi()
+
+
+
+Menyimpan
+Accepp()
+Getdescription()
+
+
+
+saranaruangkelas	
+JKP_sarana()	
+Int jumkontak
+Stringkondkontak
+String poskontak
+intkabelLCD
+String kondkabLCD
+String poskabLCD
+Int jumLampu
+String kondlampu
+String poslampu
+Int jumKipas
+String kondkipas
+String posKipas
+Int jumAC
+String kondAC
+String posAC
+String SSID
+Int bandwith
+Int jumCCTV
+String kondCTV
+String posCTV	
+
+		
+
+Kebersihanruangkelas
+Kebersihanruangkelas()
+String sirkudara
+int pencahayaan
+int kelembapan
+int celcius
+	
+
+
+Kenyamananruangkelas
+Kenyamananruangkelas()
+String kebisingan
+String bau
+String kebocoran
+String kerusakan
+String keausan
+	
+
+Keamananruangkelas
+Keamananruangkelas()
+String kekohan
+String KPJ
+String bahaya 	
+
+
+IndukKelas	
+Luas()
+Rasio()
+Kondisi()
+Posisi()
+	
+		 	
+
+
+forpolimorfis	
+Kondisi()
+Posisi()
+	
+		 	
+ruangkelasetget	
+Setget()
+Luas()
+Rasio()
+Analisisudara()
+analisiskeamanan()
+analisiskpj()
+analisiskekokohan()
+analisiskeausan()
+analisiskerusakan()
+analisiskebocoran()
+analisisbau()
+analisiskebisingan()
+analisissuhu(int suh)
+analisiskelembapan(int kel)
+analisiscahaya(int cah)
+
+	
+private String namaruang;
+private String lokasiruang;
+private String faJur;
+private int panjang;
+private int lebar;
+private int luas;
+private String bentukruang;
+private int jumlah_kursi;
+private int jumlah_pintu;
+private int jumlahjendela;
+private int rasioluas;
+private String kondisiruang;
+private String kondpintu;
+private String kondjendela;
+private String konddinding;
+private String kondatap;
+
+private String kondlantai;
+private String sirkudara;
+private int pencahayaan;
+private int kelembapan;
+private int celcius;
+private String kebisingan;
+private String bau;
+private String kebocoran;
+private String kerusakan;
+private String keausan;
+private String kekohan;
+private String KPJ;
+private String bahaya;
+private int jumkontak;
+private String kondkontak;
+private String poskontak;
+private int kabelLCD;
+private String kondkabLCD;
+private String poskabLCD;
+private int jumLampu;
+private String kondlampu;
+private String poslampu;
+private int jumKipas;
+private String kondkipas;
+private String posKipas;
+private int jumAC;
+private String kondAC;
+private String posAC;
+private int SSID;
+private int bandwith;
+private int jumCCTV;
+private String kondCTV;
+private String posCTV;
+private String analisislingkungan;
+ String hasiludara;
+ String hasilcahaya;
+String hasilsuhu;
+String hasillembab;
+String hasilbentukruang;
+String hasilrasioluas;
+String hasilpintu;
+String hasiljendela;
+String hasilkebisingan;
+String hasilbau;
+String hasilkebocoran;
+String hasilkerusakan;
+String hasilkeausan;
+String hasilkokoh;
+String hasilkpj;
+String hasilkeamanan;	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PREP CODE 
+
+PREP CODE CLASS KondisiRuangKelas()
+METHOD void untuk KondisiRuangKelas()
+INPUT panjang
+INPUT lebar
+INPUT jumkursi
+INPUT jumpintu
+INPUT jumjendela
+
+
+PREP CODE ABSTRACT CLASS IndukKelas
+METHOD abstract luas()
+METHOD abstract rasioluas()
+
+PREP CODE CLASS forpolimorfis yang di implement ke class indukinterfaces
+METHOD kondisi()
+METHOD posisi()
+
+PREP CODE CLASS identitaskelas
+LIBRARY
+
+METHOD identitaskelas()
+
+INPUT nama kelas
+INPUT alamat kelas
+INPUT lokasi
+
+PREP CODE CLASS indukinterface
+METHOD posisi()
+METHOD kondisi()
+
+PREP CODE CLASS keamananruangkelas
+LIBRARY
+
+METHOD keamananruangkelas()
+
+INPUT kekokohan
+INPUT kunci pintu dan jendela
+INPUT bahaya
+
+PREP CODE CLASS kebersihanruangkelas
+LIBRARY
+
+METHOD kebersihanruangkelas()
+
+INPUT sirkulasi udara
+INPUT nilai pencahayaan
+INPUT kelembapan (%)
+INPUT suhu (celcius)
+
+PREP CODE CLASS kenyamananruangkelas
+LIBRARY
+
+METHOD kenyamanruangkelas()
+
+INPUT bau
+INPUT kebocoran
+INPUT kerusakan
+INPUT keausan
+
+PREP CODE CLASS kondisiruangkelas
+LIBRARY
+
+METHOD kondisiruangkelas()
+
+INPUT panjang
+INPUT lebar
+INPUT jumlah kursi
+INPUT jumlah pintu
+INPUT jumlah jendela
+
+PREP CODE CLASS lingkunganruangkelas
+LIBRARY
+
+METHOD  lingkunganruangkelas()
+
+INPUT kondisi lantai
+INPUT kondisi dinding
+INPUT kondisi atap
+INPUT kondisi pintu
+INPUT kondisi jendela
+INPUT kesimpulan
+
+PREP CODE CLASS menyimpan
+METHOD menyimpan
+METHOD accept
+METHOD getdescription
+
+PREP CODE CLASS ruangkelasetget
+LIBRARY
+
+METHOD ruangkelastest()
+
+ANALISIS lingkungan
+ANALISIS cahaya
+ANALISIS kelembapan
+ANALISIS suhu
+ANALISIS kebisingan
+ANALISIS bau
+ANALISIS kebocoran
+ANALISIS kerusakan
+ANALISIS keausan
+ANALISIS kekokohan
+ANALISIS kpj
+ANALISIS keamanan
+ANALISIS udara
+ANALISIS luas
+ANALISIS rasioluas
+
+ANALISIS jumkursi, jumpintu, jumjendela 
+
+Hitung luas = panjang*lebar
+Hitung Bentuk ruang = IF panjang != lebar maka persegi panjang
+Hitung rasio = luas/jumkursi
+IF rasio >= 0.5 maka sesuai 
+IF jumpintu >= 2 maka sesuai
+IF jumjendela >=1 maka sesuai
+
+
+ANALISIS kondlantai, konddinding, kondatap, kondpintu, konjenddela
+
+If bersih maka sesuai
+
+	INPUT sirkudara
+If lancer maka sesuai
+INPUT nilai pencahayaan
+If 250 >= cahaya <= 350 maka sesuai
+INPUT kelembapan(%)
+If 70 >= lembab <= 80 maka sesuai
+INPUT susu(celcius)
+if 25 >= lembab <= 35 maka sesuai
+
+
+            ANALISIS kebisingan, bau, kebocoran, kerusakan
+	
+             INPUT kebisingan
+If tidak bising maka sesuai
+INPUT bau
+If tidak bau maka sesuai
+INPUT kebocoran
+If tidak bocor maka sesuai
+INPUT kerusakan
+If tidak aus maka sesuai
+
+
+              ANALISIS kekokohan, kunci pintu dan jendela, bahaya
+      
+	INPUT kekokohan
+If kokoh maka sesuai
+INPUT kunci pintu dan jendela
+If ada maka sesuai
+INPUT bahaya
+If aman maka sesuai
+EDIT
+If Ya maka user akan mengulang dari input kekokohan
+             If Tidak maka proses berakhir
+
+ANALASIS kontak/steker
+
+IF steker >=4 maka sesuai
+IF steker = 4 maka sesuai
+IF posisi = dipojok ruang dan posisi = dekat dosen maka sesuai
+
+
+
+
+ANALSIS LCD
+
+If kabel lcd >= 1 maka sesuai
+If kabel lcd = berfungsi maka sesuai
+If posisi = dekat dosen maka sesuai
+
+ANALISIS lampu
+
+If jumlampu >= 18 maka sesuai
+If konlampu baik = 18 maka sesuai
+If posisi = atap ruangan maka susuai
+
+ANALISIS kipas angin
+
+If jumkipas >= 2 maka sesuai
+If kondisi baik = 2 maka sesuai
+If posisi = atap ruangan maka susuai
+
+ANALISIS AC
+
+If jumAC >= 1 maka sesuai
+If kondAC baik maka sesuai
+If posisi = dibelakang/samping maka sesuai
+
+ANALISIS SSID
+
+if SSID = UMM Hostspot maka sesuai
+if bisa login maka sesuai
+
+ANALISIS CCTV
+
+If CCTV = 2 maka sesuai
+If kondCCTV baik = 2 maka sesuai
+If posisi = depan, dan posisi = belakang maka sesuai
+
+
+
+PREP CODE CLASS ruangkelastes
+LIBRARY
+
+
+METHOD main()
+
+OBJECT SRK untuk class saranaruangkelas()
+OBJECT ik untuk class identitasruangkelas()
+OBJECT kork untuk class kondisiruangkelas()
+OBJECT kebrk untuk class kebersihanruangkelas()
+OBJECT kenyrk untuk class kenyamananruangkelas()
+OBJECT keamanan untuk class keamananruangkelas()
+OBJECT lrk untuk class lingkunganruangkelas()
+OBJECT rkt untuk class ruangkelastest() 
+
+
+PREP CODE CLASS saranaruangkelas
+LIBRARY
+
+METHOD saranaruangkelas()
+
+INPUT jml steker
+INPUT jml Kabel LCD
+INPUT jml lampu
+INPUT jml kipas angin
+INPUT jml AC
+INPUT jml CCTV
+INPUT SSID
+
+Test Code :
+1.Pembuatan object method
+2.Menginputkan yang berkaitan dengan identitas ruang kelas
+3.Menginputkan yang berkaitan dengan kondisi ruang kelas (ex : panjang, lebar, dll). Kemudian diproses untuk mencari luas,rasio, bentuk ruang, dan analisa pintu dan jendela
+4.Memasukkan yang berkaitan dengan sarana(barang) (ex : LCD, lampu, kabel, dll) kemudian akan diproses untuk menganalisa tentang barang yang ada.
+5.Menginputkan tentang kondisi lingkungan ruang kelas( ex : lantai, dinding, atap, dll) kemudian diproses untuk menganalisa kebersihannya.
+6.Menginputkan tentang kondisi kebersihan ruang kelas(ex : pencahayaan, kelembapan, suhu,dll) kemudian di proses untuk  menganalisa apa yang diinputkan tadi apakah sesuai atau tidak.
+7.Menginputkan tentang kenyamanan ruang kelas, kemudian pemrosesan tentang apa yang diinputkan sebelumnya.
+8.Menginputkan tentang keamanan ruang kelas (ex : kekokohan, pintu dan jendela, bahaya) , kemudian akan dianalisa apa yang diinputkan sebelumnya. 
+9.Setelah semua proses telah dilakukan, maka akan muncul list dari apa yang telah diinputkan.
+10.Jika ingin diedit, maka akan kembali ke tempat yang ingin di edit. Jika tidak maka program akan berakhir.
